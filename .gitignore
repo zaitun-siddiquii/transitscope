@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data — raw and processed data are large and often licensed; never commit them
+data/raw/*
+data/processed/*
+data/archive/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/archive/.gitkeep
+
+# OTP graph is derived and large
+routing/otp/graph.obj
+routing/otp/*.jar
+
+# Secrets
+.env
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# OS/editor
+.DS_Store
+.vscode/
