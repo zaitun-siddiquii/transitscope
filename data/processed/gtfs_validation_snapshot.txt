@@ -1,0 +1,17 @@
+TransitScope GTFS Validation Snapshot
+Retrieved: 2026-08-28
+Source: data/archive/pmpml_gtfs_2026-08-28.zip
+
+Routes: 627
+Stops: 6696
+Trips: 15138
+Stop times: 627199
+Shapes: 55518
+Route types: 627 bus
+Missing stop coordinates: 0
+Orphan trips: 0
+Orphan stop_times -> trips: 0
+Orphan stop_times -> stops: 0
+Calendar records: 1
+Calendar dates: 0
+Service period: 2026-08-06 to 2027-02-02

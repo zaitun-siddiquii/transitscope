@@ -4,16 +4,18 @@ __pycache__/
 .venv/
 venv/
 
-# Data — raw and processed data are large and often licensed; never commit them
+# Data
 data/raw/*
 data/processed/*
-data/archive/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-!data/archive/.gitkeep
+data/archive/*.zip
 
-# OTP graph is derived and large
+# Keep reproducibility metadata
+!data/archive/source_registry.jsonl
+!data/processed/gtfs_validation_snapshot.txt
+
+# OTP generated/build artifacts
 routing/otp/graph.obj
+routing/otp/graphs/*/graph.obj
 routing/otp/*.jar
 
 # Secrets
@@ -26,3 +28,6 @@ frontend/.next/
 # OS/editor
 .DS_Store
 .vscode/
+
+# Downloaded tools
+tools/*.jar
