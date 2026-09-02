@@ -1,0 +1,18 @@
+{
+  "transitServiceStart": "2026-08-06",
+  "transitServiceEnd": "2027-02-02",
+  "transitModelTimeZone": "Asia/Kolkata",
+
+  "osm": [
+    {
+      "source": "data/pune_5km.osm.pbf"
+    }
+  ],
+
+  "transitFeeds": [
+    {
+      "type": "gtfs",
+      "source": "data/pmpml_gtfs_2026-08-28.zip"
+    }
+  ]
+}
