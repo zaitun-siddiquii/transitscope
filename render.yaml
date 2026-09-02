@@ -13,7 +13,6 @@ services:
     runtime: static
     name: transitscope-frontend
     rootDir: frontend
-    region: singapore
-    plan: free
+        plan: free
     buildCommand: npm ci && npm run build
     staticPublishPath: dist
