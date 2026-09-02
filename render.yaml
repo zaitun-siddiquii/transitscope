@@ -1,0 +1,19 @@
+services:
+  - type: web
+    runtime: python
+    name: transitscope-api
+    rootDir: backend
+    region: singapore
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn api.server:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+
+  - type: web
+    runtime: static
+    name: transitscope-frontend
+    rootDir: frontend
+    region: singapore
+    plan: free
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
